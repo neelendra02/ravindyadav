@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" role="img" aria-labelledby="title">
+  <title id="title">Human rights awareness banner</title>
+  <rect width="1200" height="220" fill="#123b68"/>
+  <circle cx="1060" cy="40" r="170" fill="#2563eb" opacity=".55"/>
+  <path d="M0 180 C240 120 420 210 650 145 S1050 90 1200 150V220H0Z" fill="#eff6ff" opacity=".18"/>
+  <g fill="#fff" font-family="sans-serif">
+    <text x="70" y="92" font-size="34" font-weight="700">मानव अधिकार • समानता • गरिमा</text>
+    <text x="70" y="142" font-size="20" opacity=".85">Human Rights • Equality • Dignity</text>
+  </g>
+</svg>
